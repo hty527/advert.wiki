@@ -8,7 +8,7 @@
 >2. 更新TopOn SDK至最新版2022-10-14：v6.1.31,<br/>
 >3. TopOn SDK初始化新增广告平台初始化配置<br/>
 #### SDK版本对照表
-|   SDK及大小	|   GroMore	|   TonOn	  |
+|   SDK平台	|   GroMore	|   TonOn	  |
 | --- | --- | --- |
 |  统一SDK  | 1.1.2 | 1.1.2 |
 |  聚合SDK  | 3.8.0.1 | 6.1.31 |
