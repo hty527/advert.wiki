@@ -31,7 +31,7 @@
         //复制libs_gromore文件夹到app下后引入libs_gromore目录下的所有.aar文件和.jar文件
         implementation fileTree(include: ['*.jar', '*.aar'], dir: 'libs_gromore')
         //广告功能逻辑SDK
-        implementation 'com.github.hty527.advert:gromore:1.1.2'
+        implementation 'com.github.hty527.advert:gromore:1.1.3.1'
 
         /**
          * 如果是Support环境
@@ -93,4 +93,4 @@
 ```
 #### 二、广告展示、拉取、缓存、混淆等请阅读[接入文档][5]
 [4]:https://www.csjplatform.com/union/media/union/download?doc_sort=mediation "下载"
-[5]:https://github.com/hty527/advert/wiki/GroMoreWiki "接入文档"
+[5]:https://github.com/hty527/advert/wiki/GroMore平台接入文档 "接入文档"
