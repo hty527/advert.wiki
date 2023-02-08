@@ -364,6 +364,8 @@
             //广告被关闭了
         }
     });
+    //获取激励视频的最终第三方广告平台ID,ID详见https://docs.toponad.com/#/zh-cn/android/android_doc/android_sdk_callback_access?id=callback_info说明
+    //int adnPlatformId = PlatformManager.getInstance().getAdnPlatformId()
 ```
 ##### 3、插屏广告
 ##### 3.1、超简单插屏(推荐)
