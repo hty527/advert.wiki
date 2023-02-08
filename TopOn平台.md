@@ -31,7 +31,7 @@
         //复制libs_topon文件夹到app下后引入libs_topon目录下的所有.aar文件和.jar文件
         implementation fileTree(include: ['*.jar', '*.aar'], dir: 'libs_topon')
         //广告功能逻辑SDK
-        implementation 'com.github.hty527.advert:topon:1.1.2'
+        implementation 'com.github.hty527.advert:topon:1.1.3.1'
     
         /**
          * 如果是Support环境
@@ -82,4 +82,4 @@
 ```
 #### 二、广告展示、拉取、缓存、混淆等请阅读[接入文档][5]
 [4]:https://docs.toponad.com/#/zh-cn/android/download/package?_t=HcOmafjKlbJSNUyNLQu069135i0758v3 "下载"
-[5]:https://github.com/hty527/advert/wiki/TopOnWiki "接入文档"
+[5]:https://github.com/hty527/advert/wiki/TopOn平台接入文档 "接入文档"
