@@ -1,6 +1,6 @@
 ### 一、接入前的准备工作
 * 到[TopOn后台][6]申请APP ID和广告位ID<br>
-* 此接入文档以穿山甲、快手、优量汇三家广告平台为接入示例<br>
+* 此工程及接入文档以穿山甲、快手、优量汇三家广告平台为接入示例<br>
 * 遇到问题请阅读[TopOn官方文档][1]<br>
 * 更多平台广告支持[第三方广告SDK下载][2]<br>
 * 配置、混淆、资源、权限等请参阅[官方文档][3]<br>
@@ -50,12 +50,10 @@
         implementation 'androidx.legacy:legacy-support-v4:1.0.0'
     }
 ```
-* 复制demo模块app-topon中app模块下的libs_topon文件夹到你的项目中的app模块中<br>
-* demo中libs目录下的oaid_sdk_1.0.25.aar为可选SDK，适配Android10及以上系统建议集成<br>
 
 ##### 3、第三方聚合平台SDK及第三方广告平台SDK配置
 ###### 3.1、复制模块app-topon下libs_topon目录内所有.aar文件到你的项目中并依赖
-###### 3.2、根据需要复制模块app-topon下libs-adn的第三方平台SDK及适配器SDK到你的项目中并依赖。更多广告SDK，请前往[下载][4]
+###### 3.2、根据需要集成的广告平台复制模块app-topon下libs-adn的第三方平台SDK及适配器SDK到你的项目中并依赖。更多广告SDK，请前往[下载][4]
 
 ##### 4、权限
 * 请尽可能的申明下列权限
