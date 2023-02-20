@@ -40,6 +40,9 @@
     
         /**
          * 如果是androidx环境
+         * 需在工程的gradle.properties文件增加下列配置：
+         * android.useAndroidX=true
+         * android.enableJetifier=true
          */
         implementation 'androidx.appcompat:appcompat:1.0.2'
         implementation 'androidx.localbroadcastmanager:localbroadcastmanager:1.1.0'
@@ -54,6 +57,7 @@
 ##### 3、第三方聚合平台SDK及第三方广告平台SDK配置
 ###### 3.1、复制模块app-topon下libs_topon目录内所有.aar文件到你的项目中并依赖
 ###### 3.2、根据需要集成的广告平台复制模块app-topon下libs-adn的第三方平台SDK及适配器SDK到你的项目中并依赖。更多广告SDK，请前往[下载][4]
+###### 3.3、demo中libs目录下的oaid_sdk_1.0.25.aar为可选SDK，适配Android10及以上系统建议集成
 
 ##### 4、权限
 * 请尽可能的申明下列权限
