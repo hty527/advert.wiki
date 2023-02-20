@@ -40,6 +40,9 @@
     
         /**
          * 如果是androidx环境
+         * 需在工程的gradle.properties文件增加下列配置：
+         * android.useAndroidX=true
+         * android.enableJetifier=true
          */
         implementation 'androidx.appcompat:appcompat:1.0.2'
         implementation 'androidx.localbroadcastmanager:localbroadcastmanager:1.1.0'
