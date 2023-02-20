@@ -1,5 +1,5 @@
 ### 一、接入前的准备工作
-* 到TopOn后台申请app_id和广告位id[官方后台][6]<br>
+* 到[TopOn后台][6]申请APP ID和广告位ID<br>
 * 此接入文档以穿山甲、快手、优量汇三家广告平台为接入示例<br>
 * 遇到问题请阅读[TopOn官方文档][1]<br>
 * 更多平台广告支持[第三方广告SDK下载][2]<br>
@@ -88,4 +88,4 @@
 [3]:https://docs.toponad.com/#/zh-cn/android/android_doc/android_sdk_config_cn_access "官方文档"
 [4]:https://docs.toponad.com/#/zh-cn/android/download/package?_t=HcOmafjKlbJSNUyNLQu069135i0758v3 "下载"
 [5]:https://github.com/hty527/advert/wiki/TopOn平台接入文档 "接入文档"
-[6]:https://app.toponad.com/m/dashboard "官方后台"
+[6]:https://app.toponad.com/m/dashboard "TopOn后台"
