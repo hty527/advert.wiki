@@ -1,9 +1,9 @@
 ### 一、接入前的准备工作
-* 开发者须具备Android开发基础及AndroidStudio编辑器的使用基础能力
-* 到[GroMore后台][6]申请APP ID和广告位ID<br>
-* 遇到问题请阅读[GroMore官方文档][1]<br>
-* 更多平台广告支持[第三方广告SDK下载][2]<br>
-* 配置、混淆、资源、权限等请参阅[官方文档][3]<br>
+* 1、开发者须具备Android开发基础及AndroidStudio编辑器的使用基础能力
+* 2、到[GroMore后台][6]申请APP ID和广告位ID<br>
+* 3、遇到问题请阅读[GroMore官方文档][1]<br>
+* 4、更多平台广告支持[第三方广告SDK下载][2]<br>
+* 5、配置、混淆、资源、权限等请参阅[官方文档][3]<br>
 
 ### 二、AndroidStudio接入
 
