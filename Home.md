@@ -1,7 +1,7 @@
 # 统一聚合平台SDK
 
 ### 一、项目及名称释义
-* 此项目是集成了第三方聚合广告平台的功能逻辑SDK<br>
+* 此项目集成了第三方聚合广告平台GroMore和TopOn的功能逻辑SDK<br>
 * GroMore SDK 和 TopOn SDK 称为聚合SDK，此项目SDK称为统一SDK，如：GroMore统一SDK 和 TopOn统一SDK。
 ### 二、项目介绍
 * 此项目下有两个SDK，分别对GroMore、TopOn两家聚合平台进行统一的客户端api标准进行二次封装，极大的方便了首次集成GroMore或TopOn以及两个聚合平台SDK切换的应用场景，位开发者节约宝贵的时间。本项目下两个SDK分别为GroMore统一SDK和TopOn统一SDK。两个SDK已分别适配穿山甲、快手、优量汇等平台广告，其它平台广告请自行添加原始广告SDK及个聚合平台的adapter进行自测！
