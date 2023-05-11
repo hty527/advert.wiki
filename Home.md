@@ -4,7 +4,7 @@
 * 此项目集成了第三方聚合广告平台GroMore和TopOn的功能逻辑SDK<br>
 * GroMore SDK 和 TopOn SDK 称为聚合SDK，此项目SDK称为统一SDK，如：GroMore统一SDK 和 TopOn统一SDK。
 ### 二、项目介绍
-* 此项目下有两个SDK，分别对GroMore、TopOn两家聚合平台进行统一的客户端api标准进行二次封装，极大的方便了首次集成GroMore或TopOn以及两个聚合平台SDK切换的应用场景，位开发者节约宝贵的时间。本项目下两个SDK分别为GroMore统一SDK和TopOn统一SDK。两个SDK已分别适配穿山甲、快手、优量汇等平台广告，其它平台广告请自行添加原始广告SDK及个聚合平台的adapter进行自测！
+* 此项目下有两个SDK，分别对GroMore、TopOn两家聚合平台进行统一的客户端api标准进行二次封装，极大的方便了首次集成GroMore或TopOn以及两个聚合平台SDK切换的应用场景，为开发者节约宝贵的时间。本项目下两个SDK分别为GroMore统一SDK和TopOn统一SDK。两个SDK已分别适配穿山甲、快手、优量汇等平台广告，其它平台广告请按照各聚合平台文档添加受支持的原始广告SDK及聚合平台提供的adapter进行自测！链接可见各统一SDK接入文档内的聚合平台官方文档。
 ### 三、功能特性
 * 开屏广告(new 一个对象就能拉去并展示广告)
 * 激励视频广告(通过管理者快速展示广告)
