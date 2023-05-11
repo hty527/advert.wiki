@@ -804,4 +804,4 @@ public class CoustomNativeRender implements NativeRenderControl {
 ##### 2、更多聚合SDK问题请阅读[GroMore接入文档][1]<br>
 [1]:https://www.csjplatform.com/union/media/union/download/detail?id=106&osType=android&locale=zh-CN "GroMore接入文档"
 
-##### 更多文档更新中。。。
+##### 更多文档不定时更新中。。。
