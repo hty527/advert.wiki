@@ -44,10 +44,10 @@
     }
 ```
 ##### 3、第三方聚合平台SDK及第三方原始广告SDK配置
-###### 3.1、复制模块app-gromore下目录libs_gromore到你的项目模块根目录下
-###### 3.2、复制模块app-gromore下目录libs-adn到你的项目模块根目录下，可跟根据需要保留第三方聚合adapter和第三方原始广告SDK，更多广告SDK，请前往[下载][4]
-###### 3.3、兼容Android10及以上设备建议集成模块app-gromore下libs目录中的oaid_sdk_1.0.25.aar
-###### 3.4、完成文件拷贝后在模块build.gradle配置中添加下列配置：
+* 3.1、复制模块app-gromore下目录libs_gromore到你的项目模块根目录下<br>
+* 3.2、复制模块app-gromore下目录libs-adn到你的项目模块根目录下，可跟根据需要保留第三方聚合adapter和第三方原始广告SDK，更多广告SDK，请前往[下载][4]<br>
+* 3.3、兼容Android10及以上设备建议集成模块app-gromore下libs目录中的oaid_sdk_1.0.25.aar<br>
+* 3.4、完成文件拷贝后在模块build.gradle配置中添加下列配置：<br>
 ```
     dependencies {
 
