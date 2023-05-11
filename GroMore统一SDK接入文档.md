@@ -223,7 +223,7 @@
     PlayManager.getInstance().startVideo(AdConfig.AD_CODE_REWARD_ID, new OnPlayListener() {
         @Override
         public void onClose(Result result) {
-            if(null!=status){
+            if(null!=status){//为空表示播放失败了
                 Logger.d(TAG,"onClose-->result:"+result.toString());
                 //播放成功并关闭了
                 Toast.makeText(getApplicationContext(),"播放结束",Toast.LENGTH_SHORT).show();
