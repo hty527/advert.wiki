@@ -44,27 +44,22 @@
     }
 ```
 ##### 3、第三方聚合平台SDK及第三方原始广告SDK配置
-* 3.1、复制模块app-gromore下目录libs_gromore到你的项目模块根目录下<br>
-* 3.2、复制模块app-gromore下目录libs-adn到你的项目模块根目录下，可跟根据需要保留第三方聚合adapter和第三方原始广告SDK，更多广告SDK，请前往[下载][4]<br>
+* 3.1、复制模块app-gromore下libs_gromore到你的项目模块根目录下<br>
+* 3.2、复制模块app-gromore下libs-adn到你的项目模块根目录下，可跟根据需要保留第三方聚合adapter和第三方原始广告SDK，更多广告SDK，请前往[官方下载][4]<br>
 * 3.3、兼容Android10及以上设备建议集成模块app-gromore下libs目录中的oaid_sdk_1.0.25.aar<br>
 * 3.4、完成文件拷贝后在模块build.gradle配置中添加下列配置：<br>
 ```
     dependencies {
-
         //引入libs、libs_gromore、libs-adn目录下的所有.aar文件和.jar文件
         implementation fileTree(include: ['*.jar', '*.aar'], dir: 'libs')
         implementation fileTree(include: ['*.jar', '*.aar'], dir: 'libs_gromore')
         implementation fileTree(include: ['*.jar', '*.aar'], dir: 'libs-adn')
-
-        //GroMore统一SDK
-        implementation 'com.github.hty527.advert:gromore:1.1.5.2'
 
         /**
          * 如果集成了快手：
          */
         //Support：
         //implementation "com.android.support:design:28.0.0"
-
         //AndroidX：
         implementation "androidx.recyclerview:recyclerview:1.2.0"
         implementation 'androidx.legacy:legacy-support-v4:1.0.0'
@@ -109,6 +104,6 @@
 [1]:https://www.csjplatform.com/union/media/union/download/detail?id=84&osType=android&locale=zh-CN "GroMore官方文档"
 [2]:https://www.csjplatform.com/union/media/union/download?doc_sort=mediation "第三方广告SDK"
 [3]:https://www.csjplatform.com/union/media/union/download/detail?id=84&docId=27211&osType=android "官方文档"
-[4]:https://www.csjplatform.com/union/media/union/download?doc_sort=mediation "下载"
-[5]:https://github.com/hty527/advert/wiki/GroMore统一SDK接入文档 "GroMore统一SDK接入文档"
+[4]:https://www.csjplatform.com/union/media/union/download?doc_sort=mediation "官方下载"
+[5]:https://github.com/hty527/advert/wiki/GroMore统一SDK接入文档 "接入文档"
 [6]:https://www.csjplatform.com/union/media/union "GroMore后台"
