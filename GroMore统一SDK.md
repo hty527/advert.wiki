@@ -2,7 +2,7 @@
 * 1、开发者须具备Android开发基础及AndroidStudio编辑器的使用基础能力
 * 2、到[GroMore后台][6]申请APP ID和广告位ID<br>
 * 3、遇到问题请阅读[GroMore官方文档][1]<br>
-* 4、更多平台广告支持[第三方广告SDK下载][2]<br>
+* 4、更多平台广告支持请到[第三方广告SDK][2]下载<br>
 * 5、配置、混淆、资源、权限等请参阅[官方文档][3]<br>
 
 ### 二、AndroidStudio接入
@@ -107,7 +107,7 @@
 ```
 #### 二、广告展示、拉取、缓存、混淆等请阅读[接入文档][5]
 [1]:https://www.csjplatform.com/union/media/union/download/detail?id=84&osType=android&locale=zh-CN "GroMore官方文档"
-[2]:https://www.csjplatform.com/union/media/union/download?doc_sort=mediation "第三方广告SDK下载"
+[2]:https://www.csjplatform.com/union/media/union/download?doc_sort=mediation "第三方广告SDK"
 [3]:https://www.csjplatform.com/union/media/union/download/detail?id=84&docId=27211&osType=android "官方文档"
 [4]:https://www.csjplatform.com/union/media/union/download?doc_sort=mediation "下载"
 [5]:https://github.com/hty527/advert/wiki/GroMore统一SDK接入文档 "GroMore统一SDK接入文档"
