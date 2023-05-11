@@ -931,4 +931,4 @@ public class CoustomNativeRender implements NativeRenderControl {
 ##### 2、更多聚合SDK问题请阅读[Topon接入文档][1]<br>
 [1]:https://docs.toponad.com/#/zh-cn/android/android_doc/android_sdk_config_cn_access "Topon接入文档"
 
-##### 更多文档更新中。。。
+##### 更多文档不定时更新中。。。
