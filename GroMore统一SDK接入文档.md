@@ -6,7 +6,7 @@
 * 广告SDK初始化，建议尽可能的早，在application中初始化
 ```
     /**
-     * 请尽可能早的在application中初始化
+     * 请注意下隐私合规情况下尽可能早的初始化SDK,必须在加载广告前初始化SDK
      * 为方便插屏广告展示，请尽量在初始化时传入Application，如果无法传入Application，则需要调用下列方法设置当前宿主Activity,插屏广告在展示的时候会实时使用当前Activity作为宿主展示，请注意更新Activity
      * PlatformManager.getInstance().setActivity(activity);
      */
@@ -55,11 +55,28 @@
                 .setDevelop(true)//是否开启开发者模式，开启后调用PlayManager和TableScreenManager来播放激励视频和插屏广告时，内部将自动跳过广告并回调有效结果。
                 .setOnEventListener(new OnEventListener() {
 
-                    /**
-                     * 根据错误码返回文字文案
-                     * @param code 错误码参考AdConstance定义的“错误码”
-                     * @return 如果返回的文字为空，则使用SDK内部默认文案
-                     */
+                  /**
+                   * 根据错误码返回文字文案
+                   * @param code 错误码参考AdConstance定义的“错误码”
+                   * @return 如果返回的文字为空，则使用SDK内部默认文案
+                   *     int CODE_CONTEXT_INVALID            = 1; //上下文无效
+                   *     int CODE_ACTIVITY_INVALID           = 2; //Activity无效或已被关闭
+                   *     int CODE_VIEWGROUP_INVALID          = 3; //ViewGroup容器无效
+                   *     int CODE_APPID_INVALID              = 4; //app_id无效
+                   *     int CODE_APPSECRECY_INVALID         = 5; //app_secrecy无效
+                   *     int CODE_ID_UNKNOWN                 = 6;//未知的广告位
+                   *     int CODE_ID_INVALID                 = 7;//无效的广告位ID
+                   *     int CODE_TYPE_INVALID               = 8;//无效的广告位类型
+                   *     int CODE_TIMOUT                     = 9;//超时
+                   *     int CODE_ADINFO_INVALID             = 10;//广告对象无效
+                   *     int CODE_REPEATED                   = 11;//正在显示中
+                   *     int CODE_AD_EMPTY                   = 12;//暂无广告填充
+                   *     int CODE_AD_LOADING                 = 13;//广告正在请求中
+                   *     int CODE_EXIST_CACHE                = 14;//存在缓存广告
+                   *     int CODE_APPLY_FAIL                 = 15;//广告应用到布局失败
+                   *     int CODE_DEVELOP                    = 16;//开发者模式，跳过广告
+                   *     int CODE_CONFIG_LOADING             = 17;//广告配置正在加载中
+                   */
                     @Override
                     public String getText(int code) {
                         switch (code) {
@@ -196,7 +213,6 @@
 * SDK内部封装了激励视频广告的拉取、播放等功能交互，也支持自行拉取广告自己展示，请根据业务场景选择。
 
 ##### 2.1、超简单激励视频(推荐)
-* <font color=red>使用PlayManager提供的api播放激励视频广告时，内部默认关闭全自动激励视频加载模式，如需启用，请传入isAutoModel参数时=true。</font>
 ```
     /**
      * 开始播放激励视屏
@@ -228,9 +244,8 @@
     });
 ```
 ##### 2.2、常规激励视频
-* 2.3.1、激励视频缓存
+* 2.3.1、激励视频预缓存
 ```
-    //为提升播放速度，建议调用下列方法提前缓存激励视频广告
     /**
      * 加载激励视频广告
      * @param context Activity类型上下文
@@ -274,11 +289,20 @@
             //广告被点击了
         }
 
+        /**
+         * @param code 错误码，参考：AdConstance 和 https://www.csjplatform.com/union/media/union/download/detail?id=106&docId=62e23367a0556d002fd3caa6&osType=android
+         * @param message 错误信息
+         * @param adCode 广告位ID
+         */
         @Override
         public void onError(int code, String message, String adCode) {
             //广告加载失败了
         }
 
+        /**
+         * @param cpmInfo cpm/cpm精度/展示单价等json字段,例如格式：{"price":"20.28470431","precision":"exact","pre_price":"0.02028470431"}
+         * @param customData 自定义透传参数
+         */
         @Override
         public void onClose(String cpmInfo, String customData) {
             //广告被关闭了
@@ -290,7 +314,6 @@
 ```
 ##### 3、插屏广告
 ##### 3.1、超简单插屏(推荐)
-* 使用TableScreenManager提供的api播放插屏广告时，内部默认关闭全自动插屏加载模式，如需启用，请传入isAutoModel参数时=true。
 ```
     /**
      * 尝试播放一个插屏广告
@@ -316,7 +339,6 @@
 ##### 3.2、常规插屏广告
 * 3.3.1、插屏广告缓存
 ```
-    //为提升播放速度，建议调用下列方法提前缓存插屏广告
     /**
      * 加载插屏广告
      * @param context Activity类型上下文
