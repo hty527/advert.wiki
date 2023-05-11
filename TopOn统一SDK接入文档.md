@@ -6,7 +6,7 @@
 * 广告SDK初始化，建议尽可能的早，在application中初始化
 ```
     /**
-     * 请尽可能早的在application中初始化
+     * 请注意下隐私合规情况下尽可能早的初始化SDK,必须在加载广告前初始化SDK
      * 为方便插屏广告展示，请尽量在初始化时传入Application，如果无法传入Application，则需要调用下列方法设置当前宿主Activity,插屏广告在展示的时候会实时使用当前Activity作为宿主展示，请注意更新Activity
      * PlatformManager.getInstance().setActivity(activity);
      */
@@ -53,6 +53,23 @@
                      * 根据错误码返回文字文案
                      * @param code 错误码参考AdConstance定义的“错误码”
                      * @return 如果返回的文字为空，则使用SDK内部默认文案
+                     *     int CODE_CONTEXT_INVALID            = 1; //上下文无效
+                     *     int CODE_ACTIVITY_INVALID           = 2; //Activity无效或已被关闭
+                     *     int CODE_VIEWGROUP_INVALID          = 3; //ViewGroup容器无效
+                     *     int CODE_APPID_INVALID              = 4; //app_id无效
+                     *     int CODE_APPSECRECY_INVALID         = 5; //app_secrecy无效
+                     *     int CODE_ID_UNKNOWN                 = 6;//未知的广告位
+                     *     int CODE_ID_INVALID                 = 7;//无效的广告位ID
+                     *     int CODE_TYPE_INVALID               = 8;//无效的广告位类型
+                     *     int CODE_TIMOUT                     = 9;//超时
+                     *     int CODE_ADINFO_INVALID             = 10;//广告对象无效
+                     *     int CODE_REPEATED                   = 11;//正在显示中
+                     *     int CODE_AD_EMPTY                   = 12;//暂无广告填充
+                     *     int CODE_AD_LOADING                 = 13;//广告正在请求中
+                     *     int CODE_EXIST_CACHE                = 14;//存在缓存广告
+                     *     int CODE_APPLY_FAIL                 = 15;//广告应用到布局失败
+                     *     int CODE_DEVELOP                    = 16;//开发者模式，跳过广告
+                     *     int CODE_CONFIG_LOADING             = 17;//广告配置正在加载中
                      */
                     @Override
                     public String getText(int code) {
@@ -221,7 +238,7 @@
 
         @Override
         public void onClose(Result result) {
-            if(null!=result){
+            if(null!=result){//为空表示播放失败了
                 Logger.d(TAG,"onClose-->result:"+result.getAd_code());
                 //播放成功并关闭了
                 Toast.makeText(getApplicationContext(),"播放结束",Toast.LENGTH_SHORT).show();
@@ -331,11 +348,20 @@
             //广告被显示了
         }
 
+        /**
+         * @param code 错误码，参考：AdConstance 和 https://docs.toponad.com/#/zh-cn/android/android_doc/android_errorcode
+         * @param message 错误信息
+         * @param adCode 广告位ID
+         */
         @Override
-        public void onClick(ATAdInfo atAdInfo) {
-            //广告被点击了
+        public void onError(int code, String message, String adCode) {
+            //广告加载失败了
         }
 
+        /**
+         * @param cpmInfo cpm/cpm精度/展示单价等json字段,例如格式：{"price":"20.28470431","precision":"exact","pre_price":"0.02028470431"}
+         * @param customData 自定义透传参数
+         */
         @Override
         public void onClose(String cpmInfo, String customData) {
             //广告被关闭了
